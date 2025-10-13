@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="CollapsibleSectionView">
+        <attr name="headerText" format="string"/>
+        <attr name="expanded" format="boolean"/>
+        <attr name="animationDuration" format="integer"/>
+        <attr name="contentLayout" format="reference"/>
+    </declare-styleable>
+</resources>

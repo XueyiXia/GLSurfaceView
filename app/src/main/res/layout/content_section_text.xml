@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="这是一段示例内容。支持任意子视图。"
+        android:textColor="#444444"
+        android:textSize="14sp"
+        android:paddingTop="8dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="- 要点一\n- 要点二\n- 要点三"
+        android:textColor="#666666"
+        android:textSize="13sp"
+        android:paddingTop="4dp"/>
+
+</LinearLayout>
